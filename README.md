@@ -1,32 +1,14 @@
-# Streaming Analytics Factory
+![Streaming Analytics · Análisis exploratorio](portada.png)
 
-![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-2.0-150458?logo=pandas&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-orange?logo=jupyter&logoColor=white)
-![Status](https://img.shields.io/badge/Status-En%20desarrollo-yellow)
-![License](https://img.shields.io/badge/License-MIT-yellow)
-![Kaggle](https://img.shields.io/badge/Kaggle-Datasets-20BEFF?logo=kaggle&logoColor=white)
+**Tres análisis en desarrollo para explorar catálogos, reproducciones y audiencias.**
 
-> Fábrica de análisis de datos sobre plataformas de streaming con foco en **valor económico real**: revenue, retención, LTV y decision-making basado en datos.
+| Caso | Datos que se pueden explorar |
+|---|---|
+| [Netflix](notebooks/01_netflix_content_analysis.ipynb) | Composición del catálogo |
+| [Spotify](notebooks/02_spotify_revenue_analysis.ipynb) | Reproducciones de canciones |
+| [Twitch](notebooks/03_twitch_monetization_analysis.ipynb) | Audiencia de canales |
 
----
-
-## 🎯 Objetivo
-
-Demostrar capacidad analítica end-to-end: desde la exploración del dataset hasta insights accionables con impacto de negocio medible. Cada notebook está diseñado como un caso de negocio real.
-
----
-
-## 👨‍💻 Enfoque del Proyecto
-
-Este repositorio documenta un **framework de análisis de datos** para plataformas de streaming. Incluye:
-
-- Metodología de análisis orientado a valor económico
-- Stack técnico recomendado (Pandas, Matplotlib, Seaborn)
-- Estructura de proyecto profesional con carpetas organizadas
-- Documentación de datasets públicos relevantes
-
----
+Los notebooks se publican sin ejecutar. Para reproducirlos, prepará los [datos de entrada](DATASETS.md). Las proyecciones económicas dependen de supuestos y no describen los ingresos reales de las plataformas.
 
 ## 📂 Estructura del Repositorio
 
@@ -126,4 +108,4 @@ Formado como Analista de Datos Jr. por Fundación Telefónica Movistar en colabo
 
 ---
 
-> Datasets obtenidos de Kaggle bajo licencias de uso público para fines educativos y de portafolio.
+> Revisá las condiciones de uso de cada fuente antes de reutilizar o distribuir sus datos.
